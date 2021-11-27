@@ -3,7 +3,7 @@ Welcome to the Playwright.Synchronous wiki!
 # Installation
 Create a console project and add the Playwright dependency.
 
-Run commands
+Run commands:
 
 `dotnet tool install --global Microsoft.Playwright.CLI`
 
