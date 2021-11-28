@@ -7,7 +7,7 @@ Run commands:
 
 `dotnet add package Microsoft.Playwright --version 1.17.0`
 
-`dotnet add package Playwright.Synchronous --version 1.17.0.2`
+`dotnet add package Playwright.Synchronous --version 1.17.0.4`
 
 `playwright install`
 
@@ -29,6 +29,7 @@ class Program
         page.Screenshot(new PageScreenshotOptions { Path = "screenshot.png" });
 
         browser.Close();
+        browser.Dispose();
         playwright.Dispose();
     }
 }
