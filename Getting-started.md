@@ -5,9 +5,9 @@ Create a console project and add the Playwright dependency.
 
 Run commands:
 
-`dotnet add package Microsoft.Playwright --version 1.17.0`
+`dotnet add package Microsoft.Playwright --version 1.17.2`
 
-`dotnet add package Playwright.Synchronous --version 1.17.0.4`
+`dotnet add package Playwright.Synchronous --version 1.17.0.7`
 
 `playwright install`
 
